@@ -215,7 +215,7 @@ Obnoxious:
   150.251.225.29:
     f: 10h 14m 00s
     i: Datacamp Limited
-    p: 30
+    p: 31
   156.146.63.144:
     f: 12-60m
     i: Datacamp Limited
@@ -239,7 +239,11 @@ Obnoxious:
   158.173.241.19:
     f: 10h 45m 37s
     i: Datacamp Limited
-    p: 30
+    p: 35
+  158.173.67.12:
+    f: 11h 09m 40s
+    i: Datacamp Limited
+    p: 32
   169.150.196.9:
     f: 12m
     i: Datacamp Limited
@@ -260,10 +264,14 @@ Obnoxious:
     f: 7m
     i: Datacamp Limited
     p: 46
+  194.146.92.61:
+    f: 10h 30m 56s
+    i: Datacamp Limited
+    p: 33
   194.5.49.84:
     f: 08h 24m 54s
     i: Datacamp Limited
-    p: 40
+    p: 45
   37.19.210.3:
     f: 6m
     i: Datacamp Limited
@@ -335,19 +343,23 @@ Obnoxious:
   158.173.77.85:
     f: 10h 39m 00s
     i: F.n.s. Holdings Limited
-    p: 35
+    p: 42
+  45.157.112.52:
+    f: 10h 25m 10s
+    i: F.n.s. Holdings Limited
+    p: 31
   158.173.166.7:
     f: 11h 46m 25s
     i: Glesys Sweden AB
-    p: 29
+    p: 36
   158.173.74.33:
     f: 09h 43m 26s
     i: Glesys Sweden AB
-    p: 34
+    p: 40
   188.126.89.61:
     f: 10h 31m 51s
     i: Glesys Sweden AB
-    p: 42
+    p: 48
   188.126.94.91:
     f: 30m
     i: Glesys Sweden AB
@@ -606,7 +618,7 @@ Obnoxious:
   196.245.54.157:
     f: 07h 21m 06s
     i: Orion Network Limited
-    p: 50
+    p: 57
   54.36.120.8:
     f: 14m
     i: OVH SAS
@@ -908,7 +920,7 @@ Obnoxious:
   45.198.224.32:
     f: 01h 52m 00s
     i: Vpsvault.host Ltd
-    p: 393
+    p: 462
   94.131.100.102:
     f: 7-9m
     i: WorkTitans B.V.

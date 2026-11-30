@@ -215,7 +215,11 @@ Obnoxious:
   150.251.225.29:
     f: 10h 14m 00s
     i: Datacamp Limited
-    p: 31
+    p: 33
+  150.251.225.35:
+    f: 11h 30m 57s
+    i: Datacamp Limited
+    p: 28
   156.146.63.144:
     f: 12-60m
     i: Datacamp Limited
@@ -239,11 +243,11 @@ Obnoxious:
   158.173.241.19:
     f: 10h 45m 37s
     i: Datacamp Limited
-    p: 35
+    p: 37
   158.173.67.12:
     f: 11h 09m 40s
     i: Datacamp Limited
-    p: 32
+    p: 39
   169.150.196.9:
     f: 12m
     i: Datacamp Limited
@@ -267,11 +271,11 @@ Obnoxious:
   194.146.92.61:
     f: 10h 30m 56s
     i: Datacamp Limited
-    p: 33
+    p: 39
   194.5.49.84:
     f: 08h 24m 54s
     i: Datacamp Limited
-    p: 45
+    p: 50
   37.19.210.3:
     f: 6m
     i: Datacamp Limited
@@ -343,23 +347,23 @@ Obnoxious:
   158.173.77.85:
     f: 10h 39m 00s
     i: F.n.s. Holdings Limited
-    p: 42
+    p: 47
   45.157.112.52:
     f: 10h 25m 10s
     i: F.n.s. Holdings Limited
-    p: 31
+    p: 35
   158.173.166.7:
     f: 11h 46m 25s
     i: Glesys Sweden AB
-    p: 36
+    p: 42
   158.173.74.33:
     f: 09h 43m 26s
     i: Glesys Sweden AB
-    p: 40
+    p: 46
   188.126.89.61:
     f: 10h 31m 51s
     i: Glesys Sweden AB
-    p: 48
+    p: 55
   188.126.94.91:
     f: 30m
     i: Glesys Sweden AB
@@ -611,6 +615,10 @@ Obnoxious:
     f: 13m
     i: Northern Illinois University
     p: 43
+  178.16.54.25:
+    f: 2m
+    i: Omegatech LTD
+    p: 504
   132.145.34.181:
     f: 25m
     i: Oracle Corporation
@@ -618,7 +626,7 @@ Obnoxious:
   196.245.54.157:
     f: 07h 21m 06s
     i: Orion Network Limited
-    p: 57
+    p: 61
   54.36.120.8:
     f: 14m
     i: OVH SAS
@@ -920,7 +928,7 @@ Obnoxious:
   45.198.224.32:
     f: 01h 52m 00s
     i: Vpsvault.host Ltd
-    p: 462
+    p: 464
   94.131.100.102:
     f: 7-9m
     i: WorkTitans B.V.
@@ -935,10 +943,6 @@ Obnoxious:
     i: Xtra Telecom S.A.
     p: 109
     u: kevincitopito
-  178.16.54.25:
-    f: 2m
-    i: Zayo Bandwidth
-    p: 504
   154.213.185.46:
     f: 15m
     i: Zillion Network Inc.

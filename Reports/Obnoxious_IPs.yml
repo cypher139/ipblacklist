@@ -215,11 +215,11 @@ Obnoxious:
   150.251.225.29:
     f: 10h 14m 00s
     i: Datacamp Limited
-    p: 44
+    p: 45
   150.251.225.35:
     f: 11h 30m 57s
     i: Datacamp Limited
-    p: 43
+    p: 46
   156.146.63.144:
     f: 12-60m
     i: Datacamp Limited
@@ -247,7 +247,7 @@ Obnoxious:
   158.173.67.12:
     f: 11h 09m 40s
     i: Datacamp Limited
-    p: 58
+    p: 63
   169.150.196.9:
     f: 12m
     i: Datacamp Limited
@@ -271,7 +271,7 @@ Obnoxious:
   194.146.92.61:
     f: 10h 30m 56s
     i: Datacamp Limited
-    p: 59
+    p: 65
   194.5.49.23:
     f: 17h 45m 38s
     i: Datacamp Limited
@@ -279,7 +279,7 @@ Obnoxious:
   194.5.49.84:
     f: 08h 24m 54s
     i: Datacamp Limited
-    p: 65
+    p: 67
   37.19.210.3:
     f: 6m
     i: Datacamp Limited
@@ -351,7 +351,7 @@ Obnoxious:
   158.173.77.85:
     f: 10h 39m 00s
     i: F.n.s. Holdings Limited
-    p: 60
+    p: 65
   217.19.30.76:
     f: 14h 05m 58s
     i: F.n.s. Holdings Limited
@@ -359,19 +359,19 @@ Obnoxious:
   45.157.112.52:
     f: 10h 25m 10s
     i: F.n.s. Holdings Limited
-    p: 50
+    p: 53
   158.173.166.7:
     f: 11h 46m 25s
     i: Glesys Sweden AB
-    p: 67
+    p: 71
   158.173.74.33:
     f: 09h 43m 26s
     i: Glesys Sweden AB
-    p: 71
+    p: 76
   188.126.89.61:
     f: 10h 31m 51s
     i: Glesys Sweden AB
-    p: 78
+    p: 82
   188.126.94.91:
     f: 30m
     i: Glesys Sweden AB
@@ -634,7 +634,7 @@ Obnoxious:
   196.245.54.157:
     f: 07h 21m 06s
     i: Orion Network Limited
-    p: 87
+    p: 90
   54.36.120.8:
     f: 14m
     i: OVH SAS

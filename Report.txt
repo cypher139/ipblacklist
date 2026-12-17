@@ -65,7 +65,7 @@
       :  Country codes: 1
 11845 : Vox Telecom Ltd <IPs: 1>
       :  Country codes: 1
-11878 : tzulo, inc. <IPs: 244>
+11878 : tzulo, inc. <IPs: 245>
       :  Country codes: 2 Reg Country Codes: 1
 11976 : Fidelity Communication International Inc. <IPs: 1>
       :  Country codes: 1
@@ -241,7 +241,7 @@
       :  Country codes: 1
 135357: HONG KONG KOWLOON TELECOMMUNICATIONS CO.,LIMITED <IPs: 1>
       :  Country codes: 1
-135377: UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED <IPs: 475>
+135377: UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED <IPs: 477>
       :  Country codes: 18 Reg Country Codes: 3
 135392: MillenialHost Limited <IPs: 1>
       :  Country codes: 1 Reg Country Codes: 1
@@ -409,7 +409,7 @@
       :  Country codes: 1
 140527: China Telecom <IPs: 1>
       :  Country codes: 1
-14061 : DigitalOcean, LLC <IPs: 3134>
+14061 : DigitalOcean, LLC <IPs: 3145>
       :  [AKA: DigitalOcean LLC]
       :  Country codes: 10 Reg Country Codes: 3
 140641: YOTTA NETWORK SERVICES PRIVATE LIMITED <IPs: 1>
@@ -458,7 +458,7 @@
       :  Country codes: 1
 141968: PT Industri Kreatif Digital <IPs: 2>
       :  Country codes: 1 Reg Country Codes: 2
-141995: Contabo Asia Private Limited <IPs: 34>
+141995: Contabo Asia Private Limited <IPs: 35>
       :  Country codes: 4 Reg Country Codes: 4
 141998: China Telecom <IPs: 1>
       :  Country codes: 1
@@ -486,7 +486,7 @@
       :  Country codes: 1 Reg Country Codes: 1
 14593 : Space Exploration Technologies Corporation <IPs: 18>
       :  Country codes: 6 Reg Country Codes: 1
-14618 : Amazon.com, Inc. <IPs: 464>
+14618 : Amazon.com, Inc. <IPs: 465>
       :  Country codes: 1 Reg Country Codes: 1
 14638 : Liberty Communications of Puerto Rico LLC <IPs: 2>
       :  Country codes: 1 Reg Country Codes: 1
@@ -715,6 +715,8 @@
 17762 : Tata Teleservices Maharashtra Ltd <IPs: 2>
       :  Country codes: 1
 17816 : China Unicom IP network China169 Guangdong province <IPs: 4>
+      :  Country codes: 1
+17858 : LG POWERCOMM <IPs: 1>
       :  Country codes: 1
 17976 : CAMGSM Company Ltd <IPs: 1>
       :  Country codes: 1
@@ -1115,7 +1117,7 @@
       :  Country codes: 1
 209605: UAB Host Baltic <IPs: 38>
       :  Country codes: 2 Reg Country Codes: 1
-209630: LLC Vash Kredit Bank <IPs: 28>
+209630: LLC Vash Kredit Bank <IPs: 29>
       :  Country codes: 2 Reg Country Codes: 1
 209641: Ihor Hosting Ltd <IPs: 14>
       :  Country codes: 1 Reg Country Codes: 1
@@ -1565,7 +1567,7 @@
       :  Country codes: 1
 25198 : Interkvm Host Srl <IPs: 38>
       :  Country codes: 3 Reg Country Codes: 1
-25369 : Hydra Communications Ltd <IPs: 527>
+25369 : Hydra Communications Ltd <IPs: 528>
       :  Country codes: 7 Reg Country Codes: 3
 25374 : ESCOM Ltd. - Haskovo <IPs: 1>
       :  Country codes: 1
@@ -1769,6 +1771,8 @@
       :  Country codes: 1
 28258 : VERO S.A <IPs: 1>
       :  Country codes: 1
+28267 : SIM INTERNET PROVEDORES DE INTERNET EIRELI. <IPs: 1>
+      :  Country codes: 1
 28283 : Adylnet Telecom <IPs: 1>
       :  Country codes: 1
 28343 : UNIFIQUE TELECOMUNICACOES S/A <IPs: 1>
@@ -1885,7 +1889,7 @@
       :  Country codes: 1
 31638 : Lepida S.c.p.A. <IPs: 1>
       :  Country codes: 1
-31898 : Oracle Corporation <IPs: 249>
+31898 : Oracle Corporation <IPs: 250>
       :  Country codes: 22 Reg Country Codes: 7
 32    : Stanford University <IPs: 2>
       :  Country codes: 1
@@ -2173,7 +2177,7 @@
       :  Country codes: 6 Reg Country Codes: 4
 396507: Emerald Onion <IPs: 4>
       :  Country codes: 1
-396982: Google LLC <IPs: 3158>
+396982: Google LLC <IPs: 3166>
       :  [AKA: Palo Alto Networks Inc]
       :  Country codes: 29 Reg Country Codes: 1
 397162: Sumofiber <IPs: 1>
@@ -2192,7 +2196,7 @@
       :  Country codes: 1
 39832 : Opera Norway AS <IPs: 1>
       :  Country codes: 1 Reg Country Codes: 1
-398324: Censys, Inc. <IPs: 979>
+398324: Censys, Inc. <IPs: 982>
       :  [AKA: Censys Inc.]
       :  Country codes: 1
 39845 : 2 Cloud Ltd. <IPs: 1>
@@ -2387,7 +2391,7 @@
       :  Country codes: 1 Reg Country Codes: 1
 44828 : Neterra Ltd. <IPs: 14>
       :  Country codes: 1
-45090 : Shenzhen Tencent Computer Systems Company Limited <IPs: 58>
+45090 : Shenzhen Tencent Computer Systems Company Limited <IPs: 59>
       :  Country codes: 1
 45102 : Alibaba (US) Technology Co., Ltd. <IPs: 563>
       :  Country codes: 14 Reg Country Codes: 2
@@ -2895,7 +2899,7 @@
       :  Country codes: 1 Reg Country Codes: 1
 62212 : SmartApe OU <IPs: 2>
       :  Country codes: 2 Reg Country Codes: 1
-62240 : Clouvider Limited <IPs: 217>
+62240 : Clouvider Limited <IPs: 218>
       :  Country codes: 13 Reg Country Codes: 7
 6233  : xTom <IPs: 6>
       :  Country codes: 1
@@ -2943,7 +2947,7 @@
       :  Country codes: 1 Reg Country Codes: 1
 6389  : AT&T Enterprises, LLC <IPs: 2>
       :  Country codes: 1
-63949 : Akamai Connected Cloud <IPs: 608>
+63949 : Akamai Connected Cloud <IPs: 612>
       :  Country codes: 14 Reg Country Codes: 3
 63969 : Race Online Limited <IPs: 1>
       :  Country codes: 1
@@ -3036,7 +3040,7 @@
       :  Country codes: 1
 8069  : Microsoft Corporation <IPs: 1>
       :  Country codes: 1
-8075  : Microsoft Corporation <IPs: 4812>
+8075  : Microsoft Corporation <IPs: 4816>
       :  [AKA: [Microsoft Azure Cloud]]
       :  Country codes: 30 Reg Country Codes: 4
 8151  : UNINET <IPs: 8>
@@ -3117,7 +3121,7 @@
       :  Country codes: 1
 9299  : Philippine Long Distance Telephone Company <IPs: 8>
       :  Country codes: 1
-931   : Hyonix <IPs: 3>
+931   : Hyonix <IPs: 4>
       :  Country codes: 2 Reg Country Codes: 1
 9312  : xTom <IPs: 3>
       :  Country codes: 1 Reg Country Codes: 1
@@ -3160,4 +3164,4 @@ None  : Unknown: No Data Given <IPs: 626>
       :  Country codes: 25 Reg Country Codes: 4
 List of Country Codes: AD AE AL AM AO AR AT AU AZ BA BD BE BG BJ BN BO BR BS BY BZ CA CD CH CI CL CM CN CO CR CU CY CZ DE DK DO DZ EC EE EG ER ES ET FI FR GB GE GH GL GR GT HK HN HR HU ID IE IL IM IN IQ IR IS IT JM JP KE KH KN KR KW KZ LA LB LI LK LT LU LV MA MC MD ME MK MM MN MO MT MU MW MX MY MZ NA NG NL NO NP NZ PA PE PH PK PL PR PS PT PY QA RO RS RU SA SC SE SG SI SK SN SO SV SY SZ TH TM TN TR TW TZ UA US UY UZ Unknown VE VN VU XK ZA ZM ZW
 List of Registered Country Codes: AE AL AM AR AT AU BE BG BZ CA CH CN CO CR CY CZ DE DK EE ES FI FR GB GE GR HK HN IE IL IN IQ IR IS JP KG KN KZ LB LT LU LV MD MO MY NG NL NO NZ PA PL PT RO RS RU SC SE SG SI SK TR UA US VG VU ZA
-IPs: 34284, ASNs: 1570, Countries: 140, Reg Countries: 65
+IPs: 34327, ASNs: 1572, Countries: 140, Reg Countries: 65

@@ -107,7 +107,7 @@
       :  Country codes: 1
 12874 : Fastweb <IPs: 2>
       :  Country codes: 1
-12876 : Scaleway SAS <IPs: 125>
+12876 : Scaleway SAS <IPs: 126>
       :  Country codes: 4 Reg Country Codes: 1
 12975 : Palestine Telecommunications Company (PALTEL) <IPs: 1>
       :  Country codes: 1
@@ -423,7 +423,7 @@
       :  Country codes: 1
 140527: China Telecom <IPs: 1>
       :  Country codes: 1
-14061 : DigitalOcean, LLC <IPs: 3196>
+14061 : DigitalOcean, LLC <IPs: 3201>
       :  [AKA: DigitalOcean LLC]
       :  Country codes: 10 Reg Country Codes: 3
 140641: YOTTA NETWORK SERVICES PRIVATE LIMITED <IPs: 1>
@@ -548,6 +548,8 @@
       :  Country codes: 1
 150303: SoloRDP <IPs: 8>
       :  Country codes: 1 Reg Country Codes: 1
+150371: Pace Telecom and Brodcasting Private Limited <IPs: 1>
+      :  Country codes: 1
 150436: Byteplus Pte. Ltd. <IPs: 35>
       :  Country codes: 3 Reg Country Codes: 1
 150452: LANDUPS LIMITED <IPs: 1>
@@ -574,7 +576,7 @@
       :  Country codes: 1
 151595: PT Merdeka Media Teknologi <IPs: 1>
       :  Country codes: 1
-15169 : Google LLC <IPs: 248>
+15169 : Google LLC <IPs: 251>
       :  Country codes: 18 Reg Country Codes: 1
 151729: SWIFTIFY PRIVATE LIMITED <IPs: 1>
       :  Country codes: 1
@@ -764,7 +766,7 @@
       :  Country codes: 1
 19527 : Google LLC <IPs: 3>
       :  Country codes: 2 Reg Country Codes: 1
-197170: TechTies Inc. <IPs: 208>
+197170: TechTies Inc. <IPs: 213>
       :  Country codes: 3 Reg Country Codes: 2
 197173: Highlight Apps Ltd <IPs: 2>
       :  Country codes: 1
@@ -805,6 +807,8 @@
 198364: Banatsync Srl <IPs: 1>
       :  Country codes: 1
 198468: DutchIS <IPs: 1>
+      :  Country codes: 1
+198518: Milichsoft Rafal Miliszewski <IPs: 1>
       :  Country codes: 1
 198550: Node Host Limited <IPs: 5>
       :  Country codes: 2 Reg Country Codes: 3
@@ -944,7 +948,7 @@
       :  Country codes: 4 Reg Country Codes: 2
 202422: G-Core Labs S.A. <IPs: 4>
       :  Country codes: 4 Reg Country Codes: 1
-202425: IP Volume inc <IPs: 47>
+202425: IP Volume inc <IPs: 48>
       :  [AKA: Al Spera, FiberXpress BV]
       :  Country codes: 2
 202448: MVPS LTD <IPs: 1>
@@ -1141,7 +1145,7 @@
       :  Country codes: 1
 209605: UAB Host Baltic <IPs: 40>
       :  Country codes: 2 Reg Country Codes: 1
-209630: LLC Vash Kredit Bank <IPs: 32>
+209630: LLC Vash Kredit Bank <IPs: 33>
       :  Country codes: 2 Reg Country Codes: 1
 209641: Ihor Hosting Ltd <IPs: 14>
       :  Country codes: 1 Reg Country Codes: 1
@@ -1179,7 +1183,7 @@
       :  Country codes: 2 Reg Country Codes: 1
 210546: Chsl One Ltd <IPs: 11>
       :  Country codes: 3 Reg Country Codes: 2
-210558: 1337 Services GmbH <IPs: 149>
+210558: 1337 Services GmbH <IPs: 150>
       :  Country codes: 5 Reg Country Codes: 3
 210644: Aeza Group LLC <IPs: 35>
       :  Country codes: 8 Reg Country Codes: 7
@@ -1450,7 +1454,7 @@
       :  Country codes: 1
 217916: Hop Bilisim Teknolojileri Anonim Sirketi <IPs: 7>
       :  Country codes: 1
-218063: Raihan Fauzan Hakim <IPs: 28>
+218063: Raihan Fauzan Hakim <IPs: 30>
       :  Country codes: 2
 218105: Express Technologies Ltd <IPs: 142>
       :  Country codes: 12 Reg Country Codes: 6
@@ -1587,7 +1591,7 @@
       :  Country codes: 1
 24875 : NovoServe B.V. <IPs: 3>
       :  Country codes: 2 Reg Country Codes: 1
-24940 : Hetzner Online GmbH <IPs: 188>
+24940 : Hetzner Online GmbH <IPs: 189>
       :  Country codes: 2 Reg Country Codes: 1
 24955 : JSC Ufanet <IPs: 1>
       :  Country codes: 1
@@ -1603,7 +1607,7 @@
       :  Country codes: 1
 25198 : Interkvm Host Srl <IPs: 38>
       :  Country codes: 3 Reg Country Codes: 1
-25369 : Hydra Communications Ltd <IPs: 541>
+25369 : Hydra Communications Ltd <IPs: 543>
       :  Country codes: 7 Reg Country Codes: 3
 25374 : ESCOM Ltd. - Haskovo <IPs: 1>
       :  Country codes: 1
@@ -1746,6 +1750,8 @@
 270725: INOVE TELECOMUNICACOES E SERVICOS LTDA <IPs: 1>
       :  Country codes: 1
 270814: ZAAZ PROVEDOR DE INTERNET E TELECOMUNICACOES LTDA <IPs: 1>
+      :  Country codes: 1
+2711  : Spirit Communications <IPs: 1>
       :  Country codes: 1
 271204: STREET RECIFE SERVICO DE COMUNICACAO LTDA <IPs: 1>
       :  Country codes: 1
@@ -1929,7 +1935,7 @@
       :  Country codes: 1
 31638 : Lepida S.c.p.A. <IPs: 1>
       :  Country codes: 1
-31898 : Oracle Corporation <IPs: 253>
+31898 : Oracle Corporation <IPs: 254>
       :  Country codes: 22 Reg Country Codes: 7
 32    : Stanford University <IPs: 2>
       :  Country codes: 1
@@ -2219,7 +2225,7 @@
       :  Country codes: 6 Reg Country Codes: 4
 396507: Emerald Onion <IPs: 4>
       :  Country codes: 1
-396982: Google LLC <IPs: 3311>
+396982: Google LLC <IPs: 3319>
       :  [AKA: Palo Alto Networks Inc]
       :  Country codes: 29 Reg Country Codes: 1
 397162: Sumofiber <IPs: 1>
@@ -2238,7 +2244,7 @@
       :  Country codes: 1
 39832 : Opera Norway AS <IPs: 1>
       :  Country codes: 1 Reg Country Codes: 1
-398324: Censys, Inc. <IPs: 999>
+398324: Censys, Inc. <IPs: 1000>
       :  [AKA: Censys Inc.]
       :  Country codes: 1
 39845 : 2 Cloud Ltd. <IPs: 1>
@@ -2345,7 +2351,7 @@
       :  Country codes: 1
 41313 : novatel Eood <IPs: 1>
       :  Country codes: 1
-4134  : Chinanet <IPs: 190>
+4134  : Chinanet <IPs: 191>
       :  Country codes: 1
 41378 : Kirino LLC <IPs: 1>
       :  Country codes: 1
@@ -2405,6 +2411,8 @@
       :  Country codes: 1
 43641 : SOLLUTIUM EU Sp z.o.o. <IPs: 6>
       :  Country codes: 1 Reg Country Codes: 3
+43766 : Mobile Telecommunication Company Saudi Arabia Joint-Stock company <IPs: 1>
+      :  Country codes: 1
 44050 : Petersburg Internet Network ltd. <IPs: 2>
       :  Country codes: 1
 44051 : Fornex Hosting S.L. <IPs: 1>
@@ -2525,7 +2533,7 @@
       :  Country codes: 1
 4764  : Aussie Broadband <IPs: 1>
       :  Country codes: 1
-4766  : Korea Telecom <IPs: 35>
+4766  : Korea Telecom <IPs: 36>
       :  Country codes: 1
 47674 : Net Solutions - Consultoria Em Tecnologias De Informacao, Sociedade Unipessoal LDA <IPs: 12>
       :  Country codes: 1
@@ -2621,7 +2629,7 @@
       :  Country codes: 1
 49825 : Lantek LLC <IPs: 1>
       :  Country codes: 1
-49870 : Alsycon B.V. <IPs: 44>
+49870 : Alsycon B.V. <IPs: 45>
       :  Country codes: 3 Reg Country Codes: 1
 49899 : Petro Welt Technologies AG <IPs: 1>
       :  Country codes: 1
@@ -2983,7 +2991,7 @@
       :  Country codes: 5 Reg Country Codes: 3
 63150 : BAGE CLOUD LLC <IPs: 1>
       :  Country codes: 1
-63199 : CDS Global Cloud Co., Ltd <IPs: 110>
+63199 : CDS Global Cloud Co., Ltd <IPs: 111>
       :  Country codes: 4 Reg Country Codes: 2
 6327  : Shaw Communications <IPs: 7>
       :  Country codes: 1
@@ -3104,7 +3112,7 @@
       :  Country codes: 1
 8069  : Microsoft Corporation <IPs: 1>
       :  Country codes: 1
-8075  : Microsoft Corporation <IPs: 4872>
+8075  : Microsoft Corporation <IPs: 4878>
       :  [AKA: [Microsoft Azure Cloud]]
       :  Country codes: 30 Reg Country Codes: 4
 8151  : UNINET <IPs: 8>
@@ -3199,7 +3207,7 @@
       :  Country codes: 1
 9371  : SAKURA Internet Inc. <IPs: 2>
       :  Country codes: 1
-9465  : AGOTOZ PTE. LTD. <IPs: 22>
+9465  : AGOTOZ PTE. LTD. <IPs: 23>
       :  Country codes: 1 Reg Country Codes: 1
 9498  : BHARTI Airtel Ltd. <IPs: 5>
       :  Country codes: 1
@@ -3230,4 +3238,4 @@ None  : Unknown: No Data Given <IPs: 608>
       :  Country codes: 25 Reg Country Codes: 4
 List of Country Codes: AD AE AL AM AO AR AT AU AZ BA BD BE BG BJ BN BO BR BS BY BZ CA CD CH CI CL CM CN CO CR CU CY CZ DE DK DO DZ EC EE EG ER ES ET FI FR GB GE GH GL GR GT HK HN HR HU ID IE IL IM IN IQ IR IS IT JM JP KE KH KN KR KW KZ LA LB LI LK LT LU LV MA MC MD ME MK MM MN MO MT MU MW MX MY MZ NA NG NL NO NP NZ PA PE PH PK PL PR PS PT PY QA RO RS RU SA SC SE SG SI SK SN SO SV SY SZ TH TM TN TR TW TZ UA US UY UZ Unknown VE VN VU XK ZA ZM ZW
 List of Registered Country Codes: AE AL AM AR AT AU BB BE BG BZ CA CH CN CO CR CY CZ DE DK EE ES FI FR GB GE GR HK HN IE IL IN IQ IR IS JP KG KN KZ LB LT LU LV MD MO MY NG NL NO NZ PA PL PT RO RS RU SC SE SG SI SK TR UA US VG VU ZA
-IPs: 34951, ASNs: 1605, Countries: 140, Reg Countries: 66
+IPs: 34998, ASNs: 1609, Countries: 140, Reg Countries: 66

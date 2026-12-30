@@ -219,11 +219,11 @@ Obnoxious:
   150.251.225.29:
     f: 10h 14m 00s
     i: Datacamp Limited
-    p: 63
+    p: 64
   150.251.225.35:
     f: 11h 30m 57s
     i: Datacamp Limited
-    p: 97
+    p: 98
   156.146.63.144:
     f: 12-60m
     i: Datacamp Limited
@@ -275,15 +275,15 @@ Obnoxious:
   194.146.92.61:
     f: 10h 30m 56s
     i: Datacamp Limited
-    p: 123
+    p: 124
   194.5.49.23:
     f: 17h 45m 38s
     i: Datacamp Limited
-    p: 46
+    p: 49
   194.5.49.84:
     f: 08h 24m 54s
     i: Datacamp Limited
-    p: 175
+    p: 176
   37.19.210.3:
     f: 6m
     i: Datacamp Limited
@@ -384,15 +384,15 @@ Obnoxious:
   158.173.166.7:
     f: 11h 46m 25s
     i: Glesys Sweden AB
-    p: 136
+    p: 137
   158.173.74.33:
     f: 09h 43m 26s
     i: Glesys Sweden AB
-    p: 141
+    p: 143
   188.126.89.61:
     f: 10h 31m 51s
     i: Glesys Sweden AB
-    p: 142
+    p: 143
   188.126.94.91:
     f: 30m
     i: Glesys Sweden AB
@@ -837,7 +837,7 @@ Obnoxious:
   198.44.135.102:
     f: 09m 49s
     i: tzulo, inc.
-    p: 912
+    p: 958
   198.44.135.109:
     f: 03m 39s
     i: tzulo, inc.
